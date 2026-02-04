@@ -1,0 +1,45 @@
+:root {
+  --bg: linear-gradient(180deg, #e8f5f3 0%, #f2ede6 50%, #ebe8f0 100%);
+  --bg-solid: #f0ebe8;
+  --card: #ffffff;
+  --ink: #1a1a1a;
+  --muted: #5a5a5a;
+  --border: #d4cfc8;
+  --accent: #0d9488;
+  --accent-dark: #0f766e;
+  --accent-light: #ccfbf1;
+  --accent-bg: rgba(13, 148, 136, 0.08);
+  --debt: #dc2626;
+  --debt-bg: #fef2f2;
+  --bills: #2563eb;
+  --bills-bg: #eff6ff;
+  --spending: #16a34a;
+  --spending-bg: #f0fdf4;
+  --savings: #059669;
+  --savings-bg: #ecfdf5;
+  --radius: 16px;
+  --radius-sm: 10px;
+  --shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Outfit", sans-serif;
+  background: #e8f5f3;
+  background: linear-gradient(180deg, #e8f5f3 0%, #f2ede6 40%, #ebe8f0 100%);
+  background-attachment: fixed;
+  color: var(--ink);
+  min-height: 100vh;
+  margin: 0;
+  padding: 2rem 1rem;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
